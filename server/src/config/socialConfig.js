@@ -1,0 +1,11 @@
+export const config = {
+  META_APP_ID: process.env.META_APP_ID,
+  META_APP_SECRET: process.env.META_APP_SECRET,
+  META_REDIRECT_URI: process.env.META_REDIRECT_URI,
+
+  LINKEDIN_CLIENT_ID: process.env.LINKEDIN_CLIENT_ID,
+  LINKEDIN_CLIENT_SECRET: process.env.LINKEDIN_CLIENT_SECRET,
+  LINKEDIN_REDIRECT_URI: process.env.LINKEDIN_REDIRECT_URI,
+
+  FRONTEND_URL: process.env.FRONTEND_URL || "http://localhost:3000",
+};
